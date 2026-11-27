@@ -1,5 +1,6 @@
 # Yiheng Lü
 
+**Student Assistant in [ISW](https://www.isw.uni-stuttgart.de/)** - Starting in Oct 2026\
 **M.Sc. in Electrical Engineering** - Starting in Oct 2026\
 Universität Stuttgart, Germany
 
